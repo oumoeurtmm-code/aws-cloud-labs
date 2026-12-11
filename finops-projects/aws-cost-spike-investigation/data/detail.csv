@@ -1,0 +1,9 @@
+month,account,currency,line_id,service,owner,quantity,unit,rate_usd,cost_usd
+2026-09,DEMO-ACCOUNT,USD,ec2-demo,Compute,Team A,1000,instance_hour,0.50,500.00
+2026-09,DEMO-ACCOUNT,USD,storage-owned,Storage,Team B,,,,160.00
+2026-09,DEMO-ACCOUNT,USD,storage-review,Storage,,,,,40.00
+2026-09,DEMO-ACCOUNT,USD,db-demo,Database,Shared,,,,300.00
+2026-10,DEMO-ACCOUNT,USD,ec2-demo,Compute,Team A,1750,instance_hour,0.40,700.00
+2026-10,DEMO-ACCOUNT,USD,storage-owned,Storage,Team B,,,,160.00
+2026-10,DEMO-ACCOUNT,USD,storage-review,Storage,,,,,80.00
+2026-10,DEMO-ACCOUNT,USD,db-demo,Database,Shared,,,,360.00
