@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ENTRA-01",
+    "events": [
+      {"id":"F01","utc":"2026-09-14T15:01:00Z","user":"alex@example.com","app":"Mail","ip":"192.0.2.24","result":"failure","mfa":"not_completed","device_id":"LAP-14","managed":true},
+      {"id":"S01","utc":"2026-09-14T15:02:00Z","user":"alex@example.com","app":"Mail","ip":"192.0.2.24","result":"success","mfa":"satisfied","device_id":"LAP-14","managed":true}
+    ],
+    "vpn_records": [
+      {"id":"VPN-71","approved":true,"user":"alex@example.com","device_id":"LAP-14","egress_ip":"192.0.2.24","start_utc":"2026-09-14T14:50:00Z","end_utc":"2026-09-14T15:20:00Z"}
+    ],
+    "confirmation":{"id":"CONF-81","authorized_channel":true,"user":"alex@example.com","event_id":"S01","decision":"recognized"}
+  },
+  {
+    "id": "ENTRA-02",
+    "events": [
+      {"id":"F02","utc":"2026-09-14T18:00:00Z","user":"sam@example.com","app":"Files","ip":"198.51.100.39","result":"failure","mfa":"not_completed","device_id":null,"managed":null},
+      {"id":"S02","utc":"2026-09-14T18:01:00Z","user":"sam@example.com","app":"Files","ip":"198.51.100.39","result":"success","mfa":"satisfied","device_id":null,"managed":null}
+    ],
+    "vpn_records": [
+      {"id":"VPN-72","approved":true,"user":"sam@example.com","device_id":"LAP-22","egress_ip":"192.0.2.24","start_utc":"2026-09-14T17:50:00Z","end_utc":"2026-09-14T18:10:00Z"}
+    ],
+    "confirmation":{"id":"CONF-82","authorized_channel":true,"user":"sam@example.com","event_id":"S02","decision":"not_recognized"}
+  }
+]

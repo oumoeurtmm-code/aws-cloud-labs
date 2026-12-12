@@ -1,0 +1,64 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.09",
+      "eventTime": "2026-12-08T15:45:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachRolePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.27",
+      "eventID": "00000000-0000-4000-8000-000000000002",
+      "eventType": "AwsApiCall",
+      "eventCategory": "Management",
+      "managementEvent": true,
+      "readOnly": false,
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/DemoChangeOperator/shift-review",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/DemoChangeOperator"
+          }
+        }
+      },
+      "requestParameters": {
+        "roleName": "DemoMetricsRole",
+        "policyArn": "arn:aws:iam::111122223333:policy/DemoProtectedAuditRead"
+      },
+      "responseElements": null
+    },
+    {
+      "eventVersion": "1.09",
+      "eventTime": "2026-12-08T15:05:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachRolePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.14",
+      "eventID": "00000000-0000-4000-8000-000000000001",
+      "eventType": "AwsApiCall",
+      "eventCategory": "Management",
+      "managementEvent": true,
+      "readOnly": false,
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/DemoChangeOperator/release-714",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::111122223333:role/DemoChangeOperator"
+          }
+        }
+      },
+      "requestParameters": {
+        "roleName": "DemoAuditRole",
+        "policyArn": "arn:aws:iam::111122223333:policy/DemoProtectedAuditRead"
+      },
+      "responseElements": null
+    }
+  ]
+}
