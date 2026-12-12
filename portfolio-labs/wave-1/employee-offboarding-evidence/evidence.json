@@ -1,0 +1,14 @@
+{
+  "case": "OFF-014",
+  "identity": "employee-014",
+  "effective_utc": "2026-10-08T15:00:00Z",
+  "notice": {"id": "HR-014", "at_utc": "2026-10-08T14:30:00Z"},
+  "review_utc": "2026-10-08T17:00:00Z",
+  "sla_minutes": 60,
+  "systems": ["Entra", "VPN", "SaaS"],
+  "events": [
+    {"id": "ENT-221", "identity": "employee-014", "system": "Entra", "action": "account_disabled", "outcome": "success", "at_utc": "2026-10-08T15:06:00Z"},
+    {"id": "VPN-310", "identity": "employee-014", "system": "VPN", "action": "access_revoked", "outcome": "success", "at_utc": "2026-10-08T15:18:00Z"},
+    {"id": "SAAS-401", "identity": "employee-014", "system": "SaaS", "action": "access_revoked", "outcome": "failure", "at_utc": "2026-10-08T15:22:00Z"}
+  ]
+}

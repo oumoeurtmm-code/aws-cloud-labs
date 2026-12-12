@@ -1,0 +1,8 @@
+Synthetic invoice reconciliation | 2026-11 | DemoAI | amounts in USD cents
+SKU | invoice | telemetry | invoice minus telemetry | note
+input | 410 | 400 | +10 | investigate
+output | 610 | 610 | +0 | matched
+Tracked request costs: Docs=550, Support=350, Unassigned=110
+Retries included in tracked costs: 210
+Non-request shared=200; credit=-100; unexplained net=+10; invoice=1120
+UNRECONCILED: review each SKU gap before assigning costs.
