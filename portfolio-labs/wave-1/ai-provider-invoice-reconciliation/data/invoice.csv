@@ -1,0 +1,5 @@
+period,provider,sku,type,cents
+2026-11,DemoAI,input,usage,410
+2026-11,DemoAI,output,usage,610
+2026-11,DemoAI,gateway,shared,200
+2026-11,DemoAI,promo,credit,-100

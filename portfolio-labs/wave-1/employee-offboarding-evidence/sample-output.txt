@@ -1,0 +1,8 @@
+OFF-014 | synthetic offboarding review | employee-014
+HR notice: HR-014 at 2026-10-08T14:30:00Z
+Effective: 2026-10-08T15:00:00Z | evidence due: 2026-10-08T16:00:00Z | as of: 2026-10-08T17:00:00Z
+Entra: VERIFIED_IN_WINDOW | ENT-221 | success at 2026-10-08T15:06:00Z
+VPN: VERIFIED_IN_WINDOW | VPN-310 | success at 2026-10-08T15:18:00Z
+SaaS: EVIDENCE_EXCEPTION | SAAS-401 | failure at 2026-10-08T15:22:00Z
+PROPOSED TICKET (not submitted) | owner: SaaS access owner | missing successful revocation evidence; confirm access state and provide approved revocation evidence.
+Missing success evidence does not prove that access remains active.

@@ -1,0 +1,9 @@
+period,provider,request_id,attempt,team,sku,cents
+2026-11,DemoAI,r1,1,Docs,input,120
+2026-11,DemoAI,r1,1,Docs,output,220
+2026-11,DemoAI,r1,2,Docs,input,80
+2026-11,DemoAI,r1,2,Docs,output,130
+2026-11,DemoAI,r2,1,Support,input,150
+2026-11,DemoAI,r2,1,Support,output,200
+2026-11,DemoAI,r3,1,,input,50
+2026-11,DemoAI,r3,1,,output,60
