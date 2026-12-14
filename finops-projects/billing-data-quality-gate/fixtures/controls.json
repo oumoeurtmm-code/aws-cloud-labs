@@ -1,0 +1,4 @@
+[
+  {"provider":"AWS","run":"aws-r1","partitions":["A"],"invoice_cents":9200},
+  {"provider":"Azure","run":"az-r1","partitions":["A","B"],"invoice_cents":12000}
+]

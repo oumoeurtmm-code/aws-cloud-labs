@@ -1,0 +1,6 @@
+[
+  {"provider":"Azure","run":"az-r1","partition":"A","amounts_cents":[7000]},
+  {"provider":"Azure","run":"az-r1","partition":"B","amounts_cents":[5000]},
+  {"provider":"Azure","run":"az-r1","partition":"B","amounts_cents":[4900]},
+  {"provider":"Azure","run":"az-r0","partition":"B","amounts_cents":[5000]}
+]

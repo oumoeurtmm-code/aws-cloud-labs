@@ -1,0 +1,32 @@
+{
+  "tenant": "demo-entra",
+  "as_of": "2026-11-30",
+  "review": {
+    "conditional_access_in_scope": true,
+    "privileged_interactive_review_in_scope": true,
+    "emergency_access_review_in_scope": true
+  },
+  "legacy_auth": {
+    "id": "CA-101",
+    "state": "report_only",
+    "blocks_legacy_clients": true,
+    "all_in_scope_identities": true,
+    "all_in_scope_resources": true
+  },
+  "privileged_mfa": {
+    "id": "CA-102",
+    "state": "enforced",
+    "strength": "phishing_resistant",
+    "all_in_scope_resources": true,
+    "covered_admins": ["DEMO-A01", "DEMO-A02"]
+  },
+  "privileged_roster": {
+    "id": "ROLE-201",
+    "complete": true,
+    "active_interactive_admins": ["DEMO-A01", "DEMO-A02"]
+  },
+  "emergency_access": {
+    "inventory_id": "EMER-301",
+    "review_evidence_id": null
+  }
+}

@@ -1,0 +1,10 @@
+Prompt cache break-even | synthetic USD | prefix only
+100,000 tokens/request; rates per million: regular $2.00, write $3.50, read $0.50.
+Minimum for savings: 2 reads after one write (3 requests).
+
+Scenario | writes | reads | bypasses | regular | caching | net savings | decision
+No reuse | 1 | 0 | 2 | $0.60 | $0.75 | -0.15 USD | NO CACHE
+Exactly break-even | 1 | 1 | 2 | $0.80 | $0.80 | +0.00 USD | NO CACHE
+First profitable window | 1 | 2 | 2 | $1.00 | $0.85 | +0.15 USD | CACHE
+More reuse | 1 | 4 | 2 | $1.40 | $0.95 | +0.45 USD | CACHE
+Expired twice: three windows | 3 | 2 | 2 | $1.40 | $1.55 | -0.15 USD | NO CACHE
