@@ -22,6 +22,8 @@ No credentials, cloud deployments, or data downloads. [Example JSON output](demo
 | B belongs to an earlier run | $70 / $120 after rejecting B | Reject snapshot; do not splice runs. |
 | A happens to equal invoice, B still missing | $120 / $120 | Hold; arithmetic does not prove completeness. |
 
+The combined gate also requires one result from each independently expected provider, AWS and Azure. A missing, duplicate, or unexpected provider prevents publication even if every supplied result is marked ready.
+
 The modeled gate checks provider/run, expected partition identity, duplicate files, and invoice tie-out. It assumes one closed billing scope, USD, a comparable billed-cost basis, and independent invoice totals already aligned to that scope. It does not validate file checksums, invoice lineage, data freshness, line-item uniqueness, or schema versions. In production, verify those independently and align provider-specific periods, accounts, taxes, credits, currency, and export-run identity before comparing totals. This is not an AWS or Azure schema, actual bill, or production approval.
 
 ## Provider references

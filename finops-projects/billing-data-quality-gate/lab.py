@@ -1,6 +1,7 @@
 """Offline portfolio demo: publish only complete, independently reconciled exports."""
 import argparse
 import json
+from collections import Counter
 from pathlib import Path
 
 
@@ -45,8 +46,14 @@ def evaluate(control, partitions):
             "missing": missing, "errors": errors}
 
 
-def combined(results):
-    if not results or any(result["status"] != "READY" for result in results):
+def combined(results, *, expected_providers=("AWS", "Azure")):
+    """Publish only when the independently expected providers appear exactly once."""
+    expected = Counter(expected_providers)
+    if not expected or any(count != 1 for count in expected.values()):
+        return {"status": "HOLD", "published_cents": None}
+    results = list(results)
+    if (Counter(result["provider"] for result in results) != expected
+            or any(result["status"] != "READY" for result in results)):
         return {"status": "HOLD", "published_cents": None}
     return {"status": "READY", "published_cents": sum(r["observed_cents"] for r in results)}
 

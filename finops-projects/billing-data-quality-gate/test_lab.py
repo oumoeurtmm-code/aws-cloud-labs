@@ -49,3 +49,19 @@ class GateTests(unittest.TestCase):
 
     def test_empty_feed_does_not_publish(self):
         self.assertEqual(combined([]), {"status": "HOLD", "published_cents": None})
+
+    def test_provider_coverage(self):
+        aws, azure = self.report["matching_late_partition"]["providers"]
+        unrelated = {**azure, "provider": "Unexpected"}
+        for results in ([aws], [azure], [aws, aws], [aws, azure, aws],
+                        [aws, unrelated], [aws, azure, unrelated]):
+            with self.subTest(results=results):
+                self.assertEqual(combined(results), {"status": "HOLD", "published_cents": None})
+        self.assertEqual(combined([azure, aws]), {"status": "READY", "published_cents": 21200})
+
+    def test_invalid_expected_coverage_holds(self):
+        aws, azure = self.report["matching_late_partition"]["providers"]
+        for expected in ((), ("AWS", "AWS")):
+            with self.subTest(expected=expected):
+                self.assertEqual(combined([aws, azure], expected_providers=expected),
+                                 {"status": "HOLD", "published_cents": None})
