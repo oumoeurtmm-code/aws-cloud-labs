@@ -1,0 +1,28 @@
+{
+  "invoice_count": 100,
+  "min_acceptance_percent": 90,
+  "manual_seconds_per_invoice": 180,
+  "labor_cents_per_hour": 3000,
+  "rate_cents_per_million_tokens": {"input": 1000, "output": 2000, "cache_read": 200, "cache_write": 2000},
+  "required_fields": ["invoice_number", "total_cents", "currency"],
+  "strategies": {
+    "A": {
+      "provider_invoice_cents": {"input": 480, "output": 216, "cache_read": 24, "cache_write": 80},
+      "initial_tokens": {"input": 4000, "output": 900, "cache_read": 1000, "cache_write": 0},
+      "retry_tokens": {"input": 4000, "output": 900, "cache_read": 1000, "cache_write": 2000},
+      "correct_first_count": 30,
+      "retry_count": 20,
+      "correct_on_retry_count": 10,
+      "review_seconds_per_invoice": 30
+    },
+    "B": {
+      "provider_invoice_cents": {"input": 800, "output": 180, "cache_read": 20, "cache_write": 0},
+      "initial_tokens": {"input": 8000, "output": 900, "cache_read": 1000, "cache_write": 0},
+      "retry_tokens": {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0},
+      "correct_first_count": 80,
+      "retry_count": 0,
+      "correct_on_retry_count": 0,
+      "review_seconds_per_invoice": 30
+    }
+  }
+}

@@ -30,3 +30,5 @@ The net gap should be zero, but two SKU gaps remain; the disposition should stil
 ## Boundaries
 
 All inputs and prices are invented. The model uses one provider, one period, one currency, one line per SKU, and at most one charge per request/attempt/SKU. Treat actual invoices as the billed control, verify the applicable rate and rounding rules, and review late telemetry or credit scope rather than guessing. This is a portfolio exercise, not a provider integration or accounting audit.
+
+Next: [AI Invoice Outcome Economics](../ai-invoice-outcome-economics/) adds quality checks, review and fallback labor, and a manual baseline using a separate fictional batch.
