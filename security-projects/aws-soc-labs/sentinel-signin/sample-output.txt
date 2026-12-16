@@ -1,0 +1,21 @@
+ENTRA-01 | CLOSE: expected activity
+Target S01: alex@example.com / Mail / 2026-09-14T15:02:00Z
+Approved VPN event: VPN-71
+Device managed: yes
+User confirmation: recognized (CONF-81)
+MFA status: satisfied (context only; does not prove user intent)
+Timeline (UTC):
+  2026-09-14T15:01:00Z F01 failure [192.0.2.24]
+  2026-09-14T15:02:00Z S01 success [192.0.2.24]
+Next: Document corroboration and close this alert; no wider compromise conclusion.
+
+ENTRA-02 | ESCALATE: sign-in needs investigation
+Target S02: sam@example.com / Files / 2026-09-14T18:01:00Z
+Approved VPN event: no matching record supplied
+Device managed: unknown
+User confirmation: not_recognized (CONF-82)
+MFA status: satisfied (context only; does not prove user intent)
+Timeline (UTC):
+  2026-09-14T18:00:00Z F02 failure [198.51.100.39]
+  2026-09-14T18:01:00Z S02 success [198.51.100.39]
+Next: Preserve records and hand off to identity response for session and app-activity review.

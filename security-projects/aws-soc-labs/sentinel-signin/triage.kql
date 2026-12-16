@@ -1,0 +1,12 @@
+// Optional synthetic query; not executed against Sentinel.
+// The result is a timeline, not an automated close/escalate verdict.
+datatable(CaseId:string, EventId:string, EventTime:datetime, User:string, App:string, IP:string, Result:string, MFA:string, DeviceId:string)
+[
+    "ENTRA-01", "F01", datetime(2026-09-14T15:01:00Z), "alex@example.com", "Mail", "192.0.2.24", "failure", "not_completed", "LAP-14",
+    "ENTRA-01", "S01", datetime(2026-09-14T15:02:00Z), "alex@example.com", "Mail", "192.0.2.24", "success", "satisfied", "LAP-14",
+    "ENTRA-02", "F02", datetime(2026-09-14T18:00:00Z), "sam@example.com", "Files", "198.51.100.39", "failure", "not_completed", "",
+    "ENTRA-02", "S02", datetime(2026-09-14T18:01:00Z), "sam@example.com", "Files", "198.51.100.39", "success", "satisfied", ""
+]
+| extend DeviceContext = iff(isempty(DeviceId), "unknown", DeviceId)
+| project CaseId, EventTime, EventId, User, App, IP, Result, MFA, DeviceContext
+| order by CaseId asc, EventTime asc
