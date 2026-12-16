@@ -1,0 +1,7 @@
+Illustrative Entra evidence review | demo-entra | 2026-11-30
+Synthetic records only; not an assessment of CISA SCuBA compliance.
+LAB-01 | FAIL | Legacy authentication block: CA-101 is report_only; it does not enforce a block.
+  Follow-up (Identity policy owner): Provide the enabled policy, included client types, scope, and exclusions.
+LAB-02 | PASS | Privileged phishing-resistant MFA: CA-102 covers the complete fictional admin roster in ROLE-201.
+LAB-03 | UNKNOWN | Emergency access evidence: Inventory alone does not show a completed review/test.
+  Follow-up (Identity governance owner): Provide a dated emergency-access review/test record and owner sign-off.

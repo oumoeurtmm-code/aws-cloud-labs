@@ -1,0 +1,174 @@
+[
+  {
+    "scenario": "initial_missing",
+    "providers": [
+      {
+        "provider": "AWS",
+        "status": "READY",
+        "observed_cents": 9200,
+        "invoice_cents": 9200,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": []
+      },
+      {
+        "provider": "Azure",
+        "status": "HOLD",
+        "observed_cents": 7000,
+        "invoice_cents": 12000,
+        "difference_cents": -5000,
+        "missing": [
+          "B"
+        ],
+        "errors": []
+      }
+    ],
+    "combined": {
+      "status": "HOLD",
+      "published_cents": null
+    }
+  },
+  {
+    "scenario": "matching_late_partition",
+    "providers": [
+      {
+        "provider": "AWS",
+        "status": "READY",
+        "observed_cents": 9200,
+        "invoice_cents": 9200,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": []
+      },
+      {
+        "provider": "Azure",
+        "status": "READY",
+        "observed_cents": 12000,
+        "invoice_cents": 12000,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": []
+      }
+    ],
+    "combined": {
+      "status": "READY",
+      "published_cents": 21200
+    }
+  },
+  {
+    "scenario": "duplicate",
+    "providers": [
+      {
+        "provider": "AWS",
+        "status": "READY",
+        "observed_cents": 9200,
+        "invoice_cents": 9200,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": []
+      },
+      {
+        "provider": "Azure",
+        "status": "REJECTED",
+        "observed_cents": 12000,
+        "invoice_cents": 12000,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": [
+          "duplicate partition: B"
+        ]
+      }
+    ],
+    "combined": {
+      "status": "HOLD",
+      "published_cents": null
+    }
+  },
+  {
+    "scenario": "invoice_variance",
+    "providers": [
+      {
+        "provider": "AWS",
+        "status": "READY",
+        "observed_cents": 9200,
+        "invoice_cents": 9200,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": []
+      },
+      {
+        "provider": "Azure",
+        "status": "HOLD",
+        "observed_cents": 11900,
+        "invoice_cents": 12000,
+        "difference_cents": -100,
+        "missing": [],
+        "errors": []
+      }
+    ],
+    "combined": {
+      "status": "HOLD",
+      "published_cents": null
+    }
+  },
+  {
+    "scenario": "wrong_run",
+    "providers": [
+      {
+        "provider": "AWS",
+        "status": "READY",
+        "observed_cents": 9200,
+        "invoice_cents": 9200,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": []
+      },
+      {
+        "provider": "Azure",
+        "status": "REJECTED",
+        "observed_cents": 7000,
+        "invoice_cents": 12000,
+        "difference_cents": -5000,
+        "missing": [
+          "B"
+        ],
+        "errors": [
+          "wrong provider or run: B"
+        ]
+      }
+    ],
+    "combined": {
+      "status": "HOLD",
+      "published_cents": null
+    }
+  },
+  {
+    "scenario": "equal_total_but_missing",
+    "providers": [
+      {
+        "provider": "AWS",
+        "status": "READY",
+        "observed_cents": 9200,
+        "invoice_cents": 9200,
+        "difference_cents": 0,
+        "missing": [],
+        "errors": []
+      },
+      {
+        "provider": "Azure",
+        "status": "HOLD",
+        "observed_cents": 12000,
+        "invoice_cents": 12000,
+        "difference_cents": 0,
+        "missing": [
+          "B"
+        ],
+        "errors": []
+      }
+    ],
+    "combined": {
+      "status": "HOLD",
+      "published_cents": null
+    }
+  }
+]

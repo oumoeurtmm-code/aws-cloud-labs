@@ -1,0 +1,14 @@
+Synthetic Savings Plans sensitivity; USD; four hourly windows
+Scenario | $/hour | units | On-Demand | plan + overage | unused | savings
+Steady | 0.00 | 4 | 4.00 | 4.00 | 0.00 | +0.00
+Bursty | 0.00 | 4 | 4.00 | 4.00 | 0.00 | +0.00
+Steady | 0.25 | 4 | 4.00 | 3.00 | 0.00 | +1.00
+Bursty | 0.25 | 4 | 4.00 | 4.00 | 0.50 | +0.00
+Steady | 0.50 | 4 | 4.00 | 2.00 | 0.00 | +2.00
+Bursty | 0.50 | 4 | 4.00 | 4.00 | 1.00 | +0.00
+Steady | 0.75 | 4 | 4.00 | 3.00 | 1.00 | +1.00
+Bursty | 0.75 | 4 | 4.00 | 4.00 | 1.50 | +0.00
+Steady | 1.00 | 4 | 4.00 | 4.00 | 2.00 | +0.00
+Bursty | 1.00 | 4 | 4.00 | 4.00 | 2.00 | +0.00
+Steady | 1.25 | 4 | 4.00 | 5.00 | 3.00 | -1.00
+Bursty | 1.25 | 4 | 4.00 | 5.00 | 3.00 | -1.00
