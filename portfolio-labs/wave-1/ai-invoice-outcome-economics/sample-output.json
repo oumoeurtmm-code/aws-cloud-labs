@@ -1,0 +1,92 @@
+{
+  "data": "synthetic",
+  "minimum_acceptance_percent": 90,
+  "manual_full_batch_cents": 15000,
+  "strategies": {
+    "A": {
+      "invoices": 100,
+      "attempts": 120,
+      "retries": 20,
+      "accepted_before_manual_fallback": 40,
+      "acceptance_percent": "40.00",
+      "token_totals": {
+        "input": 480000,
+        "output": 108000,
+        "cache_read": 120000,
+        "cache_write": 40000
+      },
+      "invoice_by_category_cents": {
+        "input": 480,
+        "output": 216,
+        "cache_read": 24,
+        "cache_write": 80
+      },
+      "reconstructed_by_category_cents": {
+        "input": 480,
+        "output": 216,
+        "cache_read": 24,
+        "cache_write": 80
+      },
+      "variance_by_category_cents": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": 0
+      },
+      "reconciled": true,
+      "api_cents": 800,
+      "api_cents_per_attempt": "6.67",
+      "api_cents_per_model_accepted_invoice": "20.00",
+      "review_minutes": "50",
+      "review_cents": 2500,
+      "api_plus_review_cents_per_model_accepted_invoice": "82.50",
+      "fallback_invoices": 60,
+      "full_batch_with_fallback_cents": 12300,
+      "delta_vs_manual_cents": -2700,
+      "passes_quality_floor": false
+    },
+    "B": {
+      "invoices": 100,
+      "attempts": 100,
+      "retries": 0,
+      "accepted_before_manual_fallback": 80,
+      "acceptance_percent": "80.00",
+      "token_totals": {
+        "input": 800000,
+        "output": 90000,
+        "cache_read": 100000,
+        "cache_write": 0
+      },
+      "invoice_by_category_cents": {
+        "input": 800,
+        "output": 180,
+        "cache_read": 20,
+        "cache_write": 0
+      },
+      "reconstructed_by_category_cents": {
+        "input": 800,
+        "output": 180,
+        "cache_read": 20,
+        "cache_write": 0
+      },
+      "variance_by_category_cents": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": 0
+      },
+      "reconciled": true,
+      "api_cents": 1000,
+      "api_cents_per_attempt": "10.00",
+      "api_cents_per_model_accepted_invoice": "12.50",
+      "review_minutes": "50",
+      "review_cents": 2500,
+      "api_plus_review_cents_per_model_accepted_invoice": "43.75",
+      "fallback_invoices": 20,
+      "full_batch_with_fallback_cents": 6500,
+      "delta_vs_manual_cents": -8500,
+      "passes_quality_floor": false
+    }
+  },
+  "decision": "NO ROLLOUT: no strategy meets quality and beats the manual baseline"
+}

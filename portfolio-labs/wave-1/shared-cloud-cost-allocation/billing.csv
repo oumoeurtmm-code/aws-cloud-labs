@@ -1,0 +1,10 @@
+invoice_id,line_id,kind,team,amount_cents,usage_units
+DEMO-001,L1,direct,Platform,18500,0
+DEMO-001,L2,direct,Product,12250,0
+DEMO-001,L3,direct,Support,7750,0
+DEMO-001,L4,direct,,3250,0
+DEMO-001,L5,shared,,10001,0
+DEMO-001,U1,usage,Platform,0,50
+DEMO-001,U2,usage,Product,0,30
+DEMO-001,U3,usage,Support,0,15
+DEMO-001,U4,usage,,0,5
