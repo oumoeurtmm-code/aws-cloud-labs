@@ -5,11 +5,24 @@
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat)
 ![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat)
 
-Hands-on AWS lab series built for **cloud engineering and FinOps practice** — each project deploys real infrastructure, covers exam-relevant concepts, and includes a full cleanup script to prevent runaway costs.
+Hands-on AWS lab series built for **cloud engineering and FinOps practice** — infrastructure exercises cover deployment and cleanup; the featured case studies run offline on synthetic data.
 
 > Built by an IT professional with 13+ years in enterprise infrastructure, now going deep on AWS, FinOps, and AI-assisted cloud automation.
 
 ---
+
+## Start here: featured case studies
+
+Four offline investigations with synthetic data. Each ends with a decision and the evidence needed to support it. No AWS login or cloud spend required.
+
+| Case study | What the evidence supports |
+| --- | --- |
+| ☁️ [AWS spend investigation](finops-projects/aws-cost-spike-investigation/ASSESSMENT.md) | **+$300** across two months. Compute drove $200; $80 of October storage needs an owner. That is not a savings claim. |
+| 🤖 [AI invoice outcome economics](portfolio-labs/wave-1/ai-invoice-outcome-economics/README.md) | **90% acceptance gate.** Neither option cleared it. The cheaper API bill cost more per accepted invoice. |
+| 🛡️ [Defensive alert triage](security-projects/aws-soc-labs/README.md) | **2 synthetic cases.** Use Entra and CloudTrail evidence to decide whether to close or escalate. |
+| 📊 [Multi-cloud billing quality](finops-projects/billing-data-quality-gate/README.md) | **$212 synthetic total.** An incomplete provider export blocks publication until the data checks pass. |
+
+[View the visual portfolio](https://oumoeurtmm-code.github.io/#case-studies) · [IAM offboarding evidence](portfolio-labs/wave-1/employee-offboarding-evidence/README.md)
 
 ## AWS Labs
 
@@ -47,7 +60,7 @@ Cost engineering projects that run alongside the AWS labs — using real AWS API
 
 ## Philosophy
 
-Every project follows the same pattern:
+The deployable infrastructure labs follow this pattern:
 
 ```
 Deploy → Learn → Clean Up
@@ -138,7 +151,7 @@ aws-cloud-labs/
 │   ├── cost_optimization/                    # Savings Plans + Right-sizing
 │   ├── best_practices/                       # FinOps Foundation lifecycle
 │   └── open_source_tools/
-└── security-projects/                        # (planned)
+└── security-projects/                        # defensive SOC practice
 ```
 ## AWS + Terraform Track
 
